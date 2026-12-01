@@ -1,0 +1,8 @@
+.DS_Store
+*.class
+*.o
+*.out
+a.out
+__pycache__/
+.vscode/
+.idea/
